@@ -1,1 +1,1 @@
-Visit our [website](https://onepiecefactions.weebly.com) and join our [Discord server](https://discord.gg/ShDTBjXUTJ)!
+_"When you decided to go to the sea, it was your own decision. Whatever happens to you on the sea, it depends on what you’ve done!" - Roronoa Zoro_
