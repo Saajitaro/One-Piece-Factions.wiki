@@ -1,16 +1,5 @@
 ## Introduction  
 This page will cover aspects of the **Mine Mine no Mi** mod and **One Piece Factions** server in some detail. For **Devil Fruit** abilities/information specifically, see ()[].  
-General format:  
-
-```
-FEATURE  
-> Basic description
-
-Details
-
-[ SERVER ]  
-Specific details for OPF server and how we've configured this feature in config
-```
 
 ## Doriki
 > **Doriki is gained from killing mobs and players.**
@@ -43,13 +32,16 @@ These rewards can be increased by 0 - 12 Doriki based on the mob's "threat" whic
 
 ***
 
-[ **SERVER** ]  
+### [ **SERVER** ]  
 
-Strictly for farming Doriki, we recommend you find a mob spawner and continuously kill the mobs to build your Doriki consistently. Alternatively, you can build your Doriki by killing mobs normally on the surface until 3000/4000 Doriki, and then find a mob spawner because, after that Doriki level, most mobs only give 1 Doriki.
+The best farms are Enderman farms and Pigmen island farms.  
+Enderman farms are built in The End.  
+Pigmen farms are Nether islands in the Overworld.
 
-Mob spawners tend to spawn ~500 mobs per hour, so you can expect to reach max Doriki in around 12/14 hours of consistent farming after 3000/4000 Doriki.
-
+You can also find a mob spawner and kill the mobs to build your Doriki.  
 Aside from mobs, the highest Doriki rewards can be obtained by killing players who have at least 75% of your Doriki.
+
+We have custom MMnM mobs, Brutes can spawn with 40/60/100 health with 50%/25%/10% chance respectively. With these mobs, you can obtain 10,000 Doriki without a spawner, but it will take a while.
 
 Config:
 ```
