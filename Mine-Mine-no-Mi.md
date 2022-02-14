@@ -67,6 +67,9 @@ If the mob you killed is a MMnM mob, you get some experience if ```(mob atk + mo
 
 If the mob you killed is NOT a MMnM mob, you get some experience if ```min[(mob atk + mob HP), 50] >= your current experience```
 
+Experience needed for Hardening Haki ability: 28 - 55  
+Experience needed for Fullbody Haki ability: 50 - 70
+
 ### Imbuing
 Imbuing Haki coats your held weapon in Haki, allowing it to hit Logias.  
 
@@ -76,6 +79,8 @@ If the mob you killed is a MMnM mob, you get some experience if ```(mob atk + mo
 
 If the mob you killed is NOT a MMnM mob, you get some experience if ```min[(mob atk + mob HP), 50] >= your current experience```  
 
+Experience needed for Imbuing Haki ability: 25 - 50
+
 ### Observation
 Observation Haki gives you the ability to dodge attacks using Futuresight and see entities through walls using Aura.  
 
@@ -84,6 +89,9 @@ It is obtained by getting hit.
 Requirements:
 - Must deal more than 1 damage
 - If your Observation Haki exp is above 30, and you have Aura unlocked, you must use it while getting hit
+
+Experience needed for Aura ability: 25 - 50  
+Experience needed for Futuresight ability: 50 - 80
 
 ***
 
