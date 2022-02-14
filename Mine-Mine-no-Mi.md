@@ -4,7 +4,7 @@ This page will cover aspects of the **Mine Mine no Mi** mod and **One Piece Fact
 ## 💪Doriki
 > **Doriki is gained from killing mobs and players.**
 
-![Rob Lucci](https://sportshub.cbsistatic.com/i/2021/03/17/986bea25-94d7-45d0-9d31-19257bc50799/rob-lucci-one-piece-1171773.jpg)
+![Rob Lucci](https://static.wikia.nocookie.net/onepiecefanon/images/2/2b/Rokougan.gif/revision/latest?cb=20200515001353)
 
 The amount of Doriki reward per kill depends on the mob or player killed. Whether you actually get that Doriki reward depends on your overall Doriki level.
 
@@ -64,7 +64,7 @@ Config:
 > Hardening Haki is applied to your fist when used, you are then able to hit Logias with punches/punch-like abilities and also deal more damage with punches.  
 > Imbuing Haki coats your held weapon in Haki, allowing it to hit Logias.  
 
-![Imbuing Haki](https://static0.gamerantimages.com/wordpress/wp-content/uploads/2021/04/Rogers-Haki.jpg?q=50&fit=crop&w=1000&dpr=1.5)
+![Imbuing Haki](https://c.tenor.com/IzANlttlU24AAAAC/luffy-one-piece.gif)
 
 **Hardening** is obtained by killing mobs or players with punches. By doing this, you increase your Hardening Haki experience.  
 
@@ -91,6 +91,8 @@ To max these Hakis, kill mobs with 100+ health. Like Withers.
 
 ### 👁️Observation (Kenbunshoku)
 > Observation Haki gives you the ability to dodge attacks using Futuresight and see entities through walls using Aura.  
+
+![Katakuri](https://comicvine.gamespot.com/a/uploads/original/11142/111420509/7617392-luffylaunch.gif)
 
 It is obtained by getting hit.  
 
