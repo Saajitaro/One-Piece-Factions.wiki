@@ -59,7 +59,7 @@ Config:
 > Kill mobs and get hit in order to unlock Haki abilities.
 
 ### Hardening
-Hardening Haki is applied to your fist when used, you are then able to hit Logias with punches/punch-like abilities and also deal more damage with punches.  
+> Hardening Haki is applied to your fist when used, you are then able to hit Logias with punches/punch-like abilities and also deal more damage with punches.  
 
 It is obtained by killing mobs or players with punches. By doing this, you increase your Hardening Haki experience.  
 
@@ -71,7 +71,7 @@ Experience needed for Hardening Haki ability: 28 - 55
 Experience needed for Fullbody Haki ability: 50 - 70
 
 ### Imbuing
-Imbuing Haki coats your held weapon in Haki, allowing it to hit Logias.  
+> Imbuing Haki coats your held weapon in Haki, allowing it to hit Logias.  
 
 It is obtained by killing mobs or players with swords. By doing this, you increase your Imbuing Haki experience.  
 
@@ -82,7 +82,7 @@ If the mob you killed is NOT a MMnM mob, you get some experience if ```min[(mob 
 Experience needed for Imbuing Haki ability: 25 - 50
 
 ### Observation
-Observation Haki gives you the ability to dodge attacks using Futuresight and see entities through walls using Aura.  
+> Observation Haki gives you the ability to dodge attacks using Futuresight and see entities through walls using Aura.  
 
 It is obtained by getting hit.  
 
