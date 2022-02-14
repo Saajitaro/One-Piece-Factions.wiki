@@ -4,7 +4,19 @@ This page will cover aspects of the **Mine Mine no Mi** mod and **One Piece Fact
 ## Doriki
 > **Doriki is gained from killing mobs and players.**
 
+![Rob Lucci](https://sportshub.cbsistatic.com/i/2021/03/17/986bea25-94d7-45d0-9d31-19257bc50799/rob-lucci-one-piece-1171773.jpg)
+
 The amount of Doriki reward per kill depends on the mob or player killed. Whether you actually get that Doriki reward depends on your overall Doriki level.
+
+**Doriki rewards for non-MMnM mobs**:  
+```(Attack damage + Max HP)/4```
+
+**Doriki rewards for MMnM mobs**:  
+Grunt: 10  
+Sniper: 15  
+Brute: 15  
+Captain: 20  
+These rewards can be increased by 0 - 12 Doriki based on the mob's "threat" which is calculated based on their AI. See ()[] for more info.
 
 **Killing mobs**: If ```Doriki reward >= (Your Doriki)/100```, then you will gain the full Doriki reward. If instead ```Doriki reward < (Your Doriki)/100```, then you get 1 Doriki.  
 ```yaml
@@ -19,16 +31,6 @@ EXAMPLES
 If your Doriki is 4000, and theirs is 3500, you get 875 as reward. Because 75% of 4000 is 3000, 3500 > 3000, and 25% of 3500 is 875.
 If your Doriki is 4000, and theirs is 2000, you get 0. Because 2000 < 3000 (75% of 4000).
 ```
-
-**Doriki rewards for non-MMnM mobs**:  
-```(Attack damage + Max HP)/4```
-
-**Doriki rewards for MMnM mobs**:  
-Grunt: 10  
-Sniper: 15  
-Brute: 15  
-Captain: 20  
-These rewards can be increased by 0 - 12 Doriki based on the mob's "threat" which is calculated based on their AI. See ()[] for more info.
 
 ***
 
@@ -58,41 +60,43 @@ Config:
 ## Haki
 > Kill mobs and get hit in order to unlock Haki abilities.
 
-### Hardening
+### Hardening and Imbuing (Busoshoku)  
 > Hardening Haki is applied to your fist when used, you are then able to hit Logias with punches/punch-like abilities and also deal more damage with punches.  
-
-It is obtained by killing mobs or players with punches. By doing this, you increase your Hardening Haki experience.  
-
-If the mob you killed is a MMnM mob, you get some experience if ```(mob atk + mob HP)*1.5 >= your current experience```  
-
-If the mob you killed is NOT a MMnM mob, you get some experience if ```min[(mob atk + mob HP), 50] >= your current experience```
-
-Experience needed for Hardening Haki ability: 28 - 55  
-Experience needed for Fullbody Haki ability: 50 - 70  
-
-A sure way to get experience for this is to kill **MMnM mobs with at least 47 health**, or **other mobs with at least 70 health**.
-
-### Imbuing
 > Imbuing Haki coats your held weapon in Haki, allowing it to hit Logias.  
 
-It is obtained by killing mobs or players with swords. By doing this, you increase your Imbuing Haki experience.  
+![Imbuing Haki](https://static0.gamerantimages.com/wordpress/wp-content/uploads/2021/04/Rogers-Haki.jpg?q=50&fit=crop&w=1000&dpr=1.5)
+
+**Hardening** is obtained by killing mobs or players with punches. By doing this, you increase your Hardening Haki experience.  
+
+**Imbuing** is obtained by killing mobs or players with swords. By doing this, you increase your Imbuing Haki experience.  
 
 If the mob you killed is a MMnM mob, you get some experience if ```(mob atk + mob HP)*1.5 >= your current experience```  
 
-If the mob you killed is NOT a MMnM mob, you get some experience if ```min[(mob atk + mob HP), 50] >= your current experience```  
+If the mob you killed is NOT a MMnM mob, you get some experience if ```min[(mob atk + mob HP), 50] >= your current experience```    
 
-Experience needed for Imbuing Haki ability: 25 - 50
+<br />
 
-A sure way to get experience for this is to kill **MMnM mobs with at least 34 health**, or **other mobs with at least 50 health**.
+**Easy way to figure out how to get experience at different stages**  
 
-### Observation
+Experience needed for Hardening Haki ability: 28 - 55  
+- Kill MMnM mobs with 19 - 37 health, or other mobs with 28 - 55 health  
+
+Experience needed for Fullbody Haki ability: 50 - 70  
+- Kill MMnM mobs with 34 - 47 health, or other mobs with 50 - 70 health  
+
+Experience needed for Imbuing Haki ability: 25 - 50  
+- Kill MMnM mobs with 17 - 34 health, or other mobs with 25 - 50 health  
+
+To max these Hakis, kill mobs with 100+ health. Like Withers.
+
+### Observation (Kenbunshoku)
 > Observation Haki gives you the ability to dodge attacks using Futuresight and see entities through walls using Aura.  
 
 It is obtained by getting hit.  
 
 Requirements:
 - Must deal more than 1 damage
-- If your Observation Haki exp is above 30, and you have Aura unlocked, you must use it while getting hit
+- If you have Aura unlocked, you must use it while getting hit
 
 Experience needed for Aura ability: 25 - 50  
 Experience needed for Futuresight ability: 50 - 80
