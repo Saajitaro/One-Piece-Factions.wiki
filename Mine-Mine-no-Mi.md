@@ -7,14 +7,14 @@ This page will cover aspects of the **Mine Mine no Mi** mod and **One Piece Fact
 The amount of Doriki reward per kill depends on the mob or player killed. Whether you actually get that Doriki reward depends on your overall Doriki level.
 
 **Killing mobs**: If ```Doriki reward >= (Your Doriki)/100```, then you will gain the full Doriki reward. If instead ```Doriki reward < (Your Doriki)/100```, then you get 1 Doriki.  
-```
+```yaml
 EXAMPLES
 If your Doriki is 500 and a mob gives 6 Doriki, you get 6 Doriki because 500/100 = 5 and 6 > 5.
 If your Doriki is 500 and a mob gives 4 Doriki, you get 1 Doriki because 500/100 = 5 and 4 < 5.
 ```
   
 **Killing players**: If ```(Killed player's Doriki) >= (Your Doriki) * 0.75```, then you get 25% of their Doriki as reward.  
-```
+```yaml
 EXAMPLES
 If your Doriki is 4000, and theirs is 3500, you get 875 as reward. Because 75% of 4000 is 3000, 3500 > 3000, and 25% of 3500 is 875.
 If your Doriki is 4000, and theirs is 2000, you get 0. Because 2000 < 3000 (75% of 4000).
@@ -44,7 +44,7 @@ Aside from mobs, the highest Doriki rewards can be obtained by killing players w
 We have custom MMnM mobs, Brutes can spawn with 40/60/100 health with 50%/25%/10% chance respectively. With these mobs, you can obtain 10,000 Doriki without a spawner, but it will take a while.
 
 Config:
-```
+```toml
 [General]
     "Mob Rewards" = true
     "Doriki Reward Multiplier" = 1.2
@@ -63,18 +63,18 @@ Hardening Haki is applied to your fist when used, you are then able to hit Logia
 
 It is obtained by killing mobs or players with punches. By doing this, you increase your Hardening Haki experience.  
 
-If the mob you killed is a MMnM mob, you get some experience if ```(mob atk + mob HP)*1.5 < your current experience```  
+If the mob you killed is a MMnM mob, you get some experience if ```(mob atk + mob HP)*1.5 >= your current experience```  
 
-If the mob you killed is NOT a MMnM mob, you get some experience if ```min[(mob atk + mob HP), 50] < your current experience```
+If the mob you killed is NOT a MMnM mob, you get some experience if ```min[(mob atk + mob HP), 50] >= your current experience```
 
 ### Imbuing
 Imbuing Haki coats your held weapon in Haki, allowing it to hit Logias.  
 
 It is obtained by killing mobs or players with swords. By doing this, you increase your Imbuing Haki experience.  
 
-If the mob you killed is a MMnM mob, you get some experience if ```(mob atk + mob HP)*1.5 < your current experience```  
+If the mob you killed is a MMnM mob, you get some experience if ```(mob atk + mob HP)*1.5 >= your current experience```  
 
-If the mob you killed is NOT a MMnM mob, you get some experience if ```min[(mob atk + mob HP), 50] < your current experience```  
+If the mob you killed is NOT a MMnM mob, you get some experience if ```min[(mob atk + mob HP), 50] >= your current experience```  
 
 ### Observation
 Observation Haki gives you the ability to dodge attacks using Futuresight and see entities through walls using Aura.  
@@ -90,4 +90,15 @@ Requirements:
 ### [ **SERVER** ]  
 In practice, the best way to get Haki experience is to kill high health/damage mobs (for Hardening and Imbuing). For Observation Haki, get hit by powerful mobs, and use Aura while it happens (if you have it).  
 
-We have custom MMnM mobs, Brutes can spawn with 40/60/100 health with 50%/25%/10% chance respectively.
+We have custom MMnM mobs, Brutes can spawn with 40/60/100 health with 50%/25%/10% chance respectively.  
+
+Config:  
+```toml
+[General]
+    "Haki Exp Multiplier" = 1.2
+    "Haoshoku Haki Unlock Logic" = "TRUE_RANDOM"
+    "Haki Exp Limit" = 100
+    [General."Stats to Keep"]
+        "Percentage of Haki Exp kept after death" = 95
+        "Keep Haki Exp" = true
+```
