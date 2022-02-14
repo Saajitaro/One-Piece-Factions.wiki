@@ -1,7 +1,7 @@
 ## Introduction  
 This page will cover aspects of the **Mine Mine no Mi** mod and **One Piece Factions** server in some detail. For **Devil Fruit** abilities/information specifically, see ()[].  
 
-## Doriki
+## 💪Doriki
 > **Doriki is gained from killing mobs and players.**
 
 ![Rob Lucci](https://sportshub.cbsistatic.com/i/2021/03/17/986bea25-94d7-45d0-9d31-19257bc50799/rob-lucci-one-piece-1171773.jpg)
@@ -32,9 +32,7 @@ If your Doriki is 4000, and theirs is 3500, you get 875 as reward. Because 75% o
 If your Doriki is 4000, and theirs is 2000, you get 0. Because 2000 < 3000 (75% of 4000).
 ```
 
-***
-
-### [ **SERVER** ]  
+### **SERVER**  
 
 The best farms are Enderman farms and Pigmen island farms.  
 Enderman farms are built in The End.  
@@ -57,10 +55,12 @@ Config:
         "Percentage of Doriki kept after death" = 90
 ```
 
-## Haki
+***
+
+## 👑Haki
 > Kill mobs and get hit in order to unlock Haki abilities.
 
-### Hardening and Imbuing (Busoshoku)  
+### 👊Hardening and Imbuing (Busoshoku)  
 > Hardening Haki is applied to your fist when used, you are then able to hit Logias with punches/punch-like abilities and also deal more damage with punches.  
 > Imbuing Haki coats your held weapon in Haki, allowing it to hit Logias.  
 
@@ -89,7 +89,7 @@ Experience needed for Imbuing Haki ability: 25 - 50
 
 To max these Hakis, kill mobs with 100+ health. Like Withers.
 
-### Observation (Kenbunshoku)
+### 👁️Observation (Kenbunshoku)
 > Observation Haki gives you the ability to dodge attacks using Futuresight and see entities through walls using Aura.  
 
 It is obtained by getting hit.  
@@ -101,9 +101,7 @@ Requirements:
 Experience needed for Aura ability: 25 - 50  
 Experience needed for Futuresight ability: 50 - 80
 
-***
-
-### [ **SERVER** ]  
+### **SERVER**  
 In practice, the best way to get Hardening and Imbuing Haki experience is to kill high health/damage mobs. For Observation Haki, get hit by powerful mobs, and use Aura while it happens (if you have it).  
 
 We have custom MMnM mobs, Brutes can spawn with 40/60/100 health with 50%/25%/10% chance respectively.  
@@ -118,3 +116,5 @@ Config:
         "Percentage of Haki Exp kept after death" = 95
         "Keep Haki Exp" = true
 ```
+
+***
