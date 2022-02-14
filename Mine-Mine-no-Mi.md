@@ -47,10 +47,45 @@ Config:
 ```
 [General]
     "Mob Rewards" = true
-    "Doriki Reward Multiplier" = 0.8
+    "Doriki Reward Multiplier" = 1.2
     "Minimum Doriki per Kill" = true
     "Doriki Limit" = 10000
     [General."Stats to Keep"]
         "Keep Doriki" = true
-        "Percentage of Doriki kept after death" = 70
+        "Percentage of Doriki kept after death" = 90
 ```
+
+## Haki
+> Kill mobs and get hit in order to unlock Haki abilities.
+
+### Hardening
+Hardening Haki is applied to your fist when used, you are then able to hit Logias with punches/punch-like abilities and also deal more damage with punches.  
+
+It is obtained by killing mobs or players with punches. By doing this, you increase your Hardening Haki experience.  
+
+If the mob you killed is a MMnM mob, you get some experience if ```(mob atk + mob HP)*1.5 < your current experience```  
+
+If the mob you killed is NOT a MMnM mob, you get some experience if ```min[(mob atk + mob HP), 50] < your current experience```
+
+### Imbuing
+Imbuing Haki coats your held weapon in Haki, allowing it to hit Logias.  
+
+It is obtained by killing mobs or players with swords. By doing this, you increase your Imbuing Haki experience.  
+
+If the mob you killed is a MMnM mob, you get some experience if ```(mob atk + mob HP)*1.5 < your current experience```  
+
+If the mob you killed is NOT a MMnM mob, you get some experience if ```min[(mob atk + mob HP), 50] < your current experience```  
+
+### Observation
+Observation Haki gives you the ability to dodge attacks using Futuresight and see entities through walls using Aura.  
+
+It is obtained by getting hit.  
+
+Requirements:
+- Must deal more than 1 damage
+- If your Observation Haki exp is above 30, and you have Aura unlocked, you must use it while getting hit
+
+***
+
+### [ **SERVER** ]  
+In practice, the best way to get Haki experience is to kill high health/damage mobs (for Hardening and Imbuing). For Observation Haki, get hit by powerful mobs, and use Aura while it happens (if you have it).  
