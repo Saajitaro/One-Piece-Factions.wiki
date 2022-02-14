@@ -36,7 +36,7 @@ These rewards can be increased by 0 - 12 Doriki based on the mob's "threat" whic
 
 The best farms are Enderman farms and Pigmen island farms.  
 Enderman farms are built in The End.  
-Pigmen farms are Nether islands in the Overworld.
+Pigmen farms are Nether islands found in the Overworld.
 
 You can also find a mob spawner and kill the mobs to build your Doriki.  
 Aside from mobs, the highest Doriki rewards can be obtained by killing players who have at least 75% of your Doriki.
@@ -68,7 +68,9 @@ If the mob you killed is a MMnM mob, you get some experience if ```(mob atk + mo
 If the mob you killed is NOT a MMnM mob, you get some experience if ```min[(mob atk + mob HP), 50] >= your current experience```
 
 Experience needed for Hardening Haki ability: 28 - 55  
-Experience needed for Fullbody Haki ability: 50 - 70
+Experience needed for Fullbody Haki ability: 50 - 70  
+
+A sure way to get experience for this is to kill **MMnM mobs with at least 47 health**, or **other mobs with at least 70 health**.
 
 ### Imbuing
 > Imbuing Haki coats your held weapon in Haki, allowing it to hit Logias.  
@@ -80,6 +82,8 @@ If the mob you killed is a MMnM mob, you get some experience if ```(mob atk + mo
 If the mob you killed is NOT a MMnM mob, you get some experience if ```min[(mob atk + mob HP), 50] >= your current experience```  
 
 Experience needed for Imbuing Haki ability: 25 - 50
+
+A sure way to get experience for this is to kill **MMnM mobs with at least 34 health**, or **other mobs with at least 50 health**.
 
 ### Observation
 > Observation Haki gives you the ability to dodge attacks using Futuresight and see entities through walls using Aura.  
@@ -96,7 +100,7 @@ Experience needed for Futuresight ability: 50 - 80
 ***
 
 ### [ **SERVER** ]  
-In practice, the best way to get Haki experience is to kill high health/damage mobs (for Hardening and Imbuing). For Observation Haki, get hit by powerful mobs, and use Aura while it happens (if you have it).  
+In practice, the best way to get Hardening and Imbuing Haki experience is to kill high health/damage mobs. For Observation Haki, get hit by powerful mobs, and use Aura while it happens (if you have it).  
 
 We have custom MMnM mobs, Brutes can spawn with 40/60/100 health with 50%/25%/10% chance respectively.  
 
