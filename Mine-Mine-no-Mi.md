@@ -89,3 +89,5 @@ Requirements:
 
 ### [ **SERVER** ]  
 In practice, the best way to get Haki experience is to kill high health/damage mobs (for Hardening and Imbuing). For Observation Haki, get hit by powerful mobs, and use Aura while it happens (if you have it).  
+
+We have custom MMnM mobs, Brutes can spawn with 40/60/100 health with 50%/25%/10% chance respectively.
