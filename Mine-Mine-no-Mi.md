@@ -81,6 +81,33 @@ Config:
 ## 👑Haki
 > Kill mobs and get hit in order to unlock Haki abilities.
 
+#### **Doriki needed for each Haki**  
+You need to reach certain Doriki levels to actually unlock the Haki abilities.  
+**Note that reaching these Doriki levels alone doesn't mean you'll get the ability straight away. You need the correct amount of Haki experience as well (next section).**  
+
+- Hardening: 4,000
+- Fullbody: 5,000
+- Imbuing: 4,500
+- Aura: 1,500
+- Futuresight: 6,000
+
+#### **Haki experience needed to unlock abilities**  
+You need the above Doriki levels in addition to this.
+
+Experience needed for **Hardening Haki** ability: 28 - 55  
+- Kill MMnM mobs with 19 - 37 health, or other mobs with 28 - 55 health  
+
+Experience needed for **Fullbody Haki** ability: 50 - 70  
+- Kill MMnM mobs with 34 - 47 health, or other mobs with 50 - 70 health  
+
+Experience needed for **Imbuing Haki** ability: 25 - 50  
+- Kill MMnM mobs with 17 - 34 health, or other mobs with 25 - 50 health  
+
+To max the above Haki, kill mobs with 100+ health. Like Withers.
+
+Experience needed for **Aura** ability: 25 - 50  
+Experience needed for **Futuresight** ability: 50 - 80
+
 ### 👊Hardening and Imbuing (Busoshoku)  
 > Hardening Haki is applied to your fist when used, you are then able to hit Logias with punches/punch-like abilities and also deal more damage with punches.  
 > Imbuing Haki coats your held weapon in Haki, allowing it to hit Logias.  
@@ -95,30 +122,6 @@ If the mob you killed is a MMnM mob, you get some experience if ```(mob atk + mo
 
 If the mob you killed is NOT a MMnM mob, you get some experience if ```min[(mob atk + mob HP), 50] >= your current experience```    
 
-#### **Doriki needed for each Haki**  
-You need to reach certain Doriki levels to actually unlock the Haki abilities.  
-**Note that reaching these Doriki levels alone doesn't mean you'll get the ability straight away. You need the correct amount of Haki experience as well (next section).**  
-
-- Hardening: 4,000
-- Fullbody: 5,000
-- Imbuing: 4,500
-- Aura: 1,500
-- Futuresight: 6,000
-
-#### **Haki experience needed to unlock abilities**  
-You need the above Doriki levels in addition to this.
-
-Experience needed for Hardening Haki ability: 28 - 55  
-- Kill MMnM mobs with 19 - 37 health, or other mobs with 28 - 55 health  
-
-Experience needed for Fullbody Haki ability: 50 - 70  
-- Kill MMnM mobs with 34 - 47 health, or other mobs with 50 - 70 health  
-
-Experience needed for Imbuing Haki ability: 25 - 50  
-- Kill MMnM mobs with 17 - 34 health, or other mobs with 25 - 50 health  
-
-To max these Hakis, kill mobs with 100+ health. Like Withers.
-
 ### 👁️Observation (Kenbunshoku)
 > Observation Haki gives you the ability to dodge attacks using Futuresight and see entities through walls using Aura.  
 
@@ -129,9 +132,6 @@ It is obtained by getting hit.
 Requirements:
 - Must deal more than 1 damage
 - If you have Aura unlocked, you must use it while getting hit
-
-Experience needed for Aura ability: 25 - 50  
-Experience needed for Futuresight ability: 50 - 80
 
 ### ⚙️**Server Info**  
 In practice, the best way to get Hardening and Imbuing Haki experience is to kill high health/damage mobs. For Observation Haki, get hit by powerful mobs, and use Aura while it happens (if you have it).  
