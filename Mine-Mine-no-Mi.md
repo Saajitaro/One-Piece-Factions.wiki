@@ -81,6 +81,8 @@ Config:
 ## 👑Haki
 > Kill mobs and get hit in order to unlock Haki abilities.
 
+![Shanks](https://i.pinimg.com/originals/b8/86/ee/b886ee0abe328bdee908130084e4616e.gif)
+
 #### **Doriki needed for each Haki**  
 You need to reach certain Doriki levels to actually unlock the Haki abilities.  
 **Note that reaching these Doriki levels alone doesn't mean you'll get the ability straight away. You need the correct amount of Haki experience as well (next section).**  
