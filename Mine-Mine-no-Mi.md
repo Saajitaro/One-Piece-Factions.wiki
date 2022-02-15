@@ -32,6 +32,27 @@ If your Doriki is 4000, and theirs is 3500, you get 875 as reward. Because 75% o
 If your Doriki is 4000, and theirs is 2000, you get 0. Because 2000 < 3000 (75% of 4000).
 ```
 
+### 🎯**Doriki Thresholds**
+
+When reaching these doriki levels, you will unlock abilities depending on your race!  
+All Cyborg abilities are unlocked by default, and require Cola to use them. The easiest way to maintain Cola is getting a Cola backpack and having Ultra Cola in your inventory.
+
+| Doriki | Human | Fishman | Mink |
+| --- | --- | --- | --- | 
+| 500 | Soru | | Eleclaw | 
+| 800 | | Uchimizu | Electrical Missile | 
+| 1,000 | Tekkai | | | 
+| 1,200 | | | Sulong | 
+| 1,250 | Geppo | | | 
+| 1,500 | | Kachiage Haisoku | | 
+| 2,000 | | Two Fish Engine | | 
+| 3,000 | Shigan | Samehada Shotei | Electrical Tempest Ability | 
+| 3,600 | Kami-E | | Electrical Luna | 
+| 5,000 | Rankyaku | Murasame | | 
+| 5,500 | | Yarinami | | 
+| 7,000 | Rokuogan | | Electrical Shower | 
+| 7,500 | | Karakusagawara Sekien | | 
+
 ### ⚙️**Server Info**  
 
 The best farms are Enderman farms and Pigmen island farms.  
