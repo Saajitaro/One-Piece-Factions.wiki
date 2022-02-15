@@ -95,9 +95,18 @@ If the mob you killed is a MMnM mob, you get some experience if ```(mob atk + mo
 
 If the mob you killed is NOT a MMnM mob, you get some experience if ```min[(mob atk + mob HP), 50] >= your current experience```    
 
-<br />
+#### **Doriki needed for each Haki**  
+You need to reach certain Doriki levels to actually unlock the Haki abilities.  
+**Note that reaching these Doriki levels alone doesn't mean you'll get the ability straight away. You need the correct amount of Haki experience as well (next section).**  
 
-**Easy way to figure out how to get experience at different stages**  
+- Hardening: 4,000
+- Fullbody: 5,000
+- Imbuing: 4,500
+- Aura: 1,500
+- Futuresight: 6,000
+
+#### **Haki experience needed to unlock abilities**  
+You need the above Doriki levels in addition to this.
 
 Experience needed for Hardening Haki ability: 28 - 55  
 - Kill MMnM mobs with 19 - 37 health, or other mobs with 28 - 55 health  
