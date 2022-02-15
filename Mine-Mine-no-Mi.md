@@ -32,7 +32,7 @@ If your Doriki is 4000, and theirs is 3500, you get 875 as reward. Because 75% o
 If your Doriki is 4000, and theirs is 2000, you get 0. Because 2000 < 3000 (75% of 4000).
 ```
 
-### **SERVER**  
+### ⚙️**Server Info**  
 
 The best farms are Enderman farms and Pigmen island farms.  
 Enderman farms are built in The End.  
@@ -103,7 +103,7 @@ Requirements:
 Experience needed for Aura ability: 25 - 50  
 Experience needed for Futuresight ability: 50 - 80
 
-### **SERVER**  
+### ⚙️**Server Info**  
 In practice, the best way to get Hardening and Imbuing Haki experience is to kill high health/damage mobs. For Observation Haki, get hit by powerful mobs, and use Aura while it happens (if you have it).  
 
 We have custom MMnM mobs, Brutes can spawn with 40/60/100 health with 50%/25%/10% chance respectively.  
