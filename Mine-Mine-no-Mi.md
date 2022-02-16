@@ -1,7 +1,7 @@
 ## Introduction  
 This page will cover aspects of the **Mine Mine no Mi** mod and **One Piece Factions** server in some detail. For **Devil Fruit** abilities/information specifically, see ()[].  
 
-## 💪Doriki
+## 🌀Doriki
 > **Doriki is gained from killing mobs and players.**
 
 ![Rob Lucci](https://static.wikia.nocookie.net/onepiecefanon/images/2/2b/Rokougan.gif/revision/latest?cb=20200515001353)
@@ -134,6 +134,14 @@ It is obtained by getting hit.
 Requirements:
 - Must deal more than 1 damage
 - If you have Aura unlocked, you must use it while getting hit
+
+### 👑Conqueror's Haki (Haoshoku)  
+> Conqueror's Haki knocks out players with less Doriki than you.  
+
+You're either born with it or you're not.
+
+Requirements:
+- Be lucky
 
 ### ⚙️**Server Info**  
 In practice, the best way to get Hardening and Imbuing Haki experience is to kill high health/damage mobs. For Observation Haki, get hit by powerful mobs, and use Aura while it happens (if you have it).  
