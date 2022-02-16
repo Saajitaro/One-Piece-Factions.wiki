@@ -1,7 +1,7 @@
 ## Introduction  
 This page will cover aspects of the **Mine Mine no Mi** mod and **One Piece Factions** server in some detail. For **Devil Fruit** abilities/information specifically, see ()[].  
 
-## 🌀Doriki
+## 💪Doriki
 > **Doriki is gained from killing mobs and players.**
 
 ![Rob Lucci](https://static.wikia.nocookie.net/onepiecefanon/images/2/2b/Rokougan.gif/revision/latest?cb=20200515001353)
@@ -78,7 +78,7 @@ Config:
 
 ***
 
-## 👑Haki
+## 🌀Haki
 > Kill mobs and get hit in order to unlock Haki abilities.
 
 ![Shanks](https://i.pinimg.com/originals/b8/86/ee/b886ee0abe328bdee908130084e4616e.gif)
