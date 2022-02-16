@@ -81,7 +81,7 @@ Config:
 ## 🌀Haki
 > Kill mobs and get hit in order to unlock Haki abilities.
 
-![Shanks](https://i.pinimg.com/originals/b8/86/ee/b886ee0abe328bdee908130084e4616e.gif)
+![Luffy](https://c.tenor.com/pzP9KCx32ggAAAAC/luffy-one-piece.gif)
 
 #### **Doriki needed for each Haki**  
 You need to reach certain Doriki levels to actually unlock the Haki abilities.  
@@ -137,6 +137,8 @@ Requirements:
 
 ### 👑Conqueror's Haki (Haoshoku)  
 > Conqueror's Haki knocks out players with less Doriki than you.  
+
+![Shanks](https://i.pinimg.com/originals/b8/86/ee/b886ee0abe328bdee908130084e4616e.gif)
 
 You're either born with it or you're not.
 
