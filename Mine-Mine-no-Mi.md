@@ -81,7 +81,7 @@ Config:
 ## 🌀Haki
 > Kill mobs and get hit in order to unlock Haki abilities.
 
-![Luffy](https://c.tenor.com/pzP9KCx32ggAAAAC/luffy-one-piece.gif)
+![Luffy](https://i.pinimg.com/originals/d8/50/db/d850dbe2a95e7c76221120a4677e4444.gif)
 
 #### **Doriki needed for each Haki**  
 You need to reach certain Doriki levels to actually unlock the Haki abilities.  
@@ -143,7 +143,7 @@ Requirements:
 You're either born with it or you're not.
 
 Requirements:
-- Be lucky
+- Luck
 
 ### ⚙️**Server Info**  
 In practice, the best way to get Hardening and Imbuing Haki experience is to kill high health/damage mobs. For Observation Haki, get hit by powerful mobs, and use Aura while it happens (if you have it).  
