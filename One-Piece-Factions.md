@@ -30,7 +30,7 @@ We've made some balancing changes to the Enigmatic Legacy mod.
 
 ### Pearl of The Void
 * Enabled: True
-* Damage From Darkness Every Second: 5
+* Damage From Darkness Every Second: 3
 * Chance To Prevent Death: 15%
 * Range To Detect Creature In Darkness: 6
 * Wither Effect Duration: 3 seconds
